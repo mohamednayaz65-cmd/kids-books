@@ -1,0 +1,6 @@
+{
+  "name": "KidsBooks",
+  "description": "Premium printable coloring books and activity eBooks for kids aged 2-8.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
